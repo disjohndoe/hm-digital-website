@@ -317,8 +317,25 @@ const productsActive = productItems.some((p) => isActive(p.href, currentPath));
         if (desktop && typeof window.closeMenu === 'function') window.closeMenu();
       }
 
+      // require a 24px gap between adjacent items (nav's internal rhythm) so
+      // groups and phone never sit flush; with space-between the outer items
+      // pin to the edges, so only the gaps between them show the free space
       function fits() {
-        return row.scrollWidth <= row.clientWidth + 1;
+        var right = null;
+        var minGap = Infinity;
+        for (var i = 0; i < row.children.length; i++) {
+          var el = row.children[i];
+          var cs = window.getComputedStyle(el);
+          if (cs.display === 'none' || cs.position === 'absolute') continue;
+          var r = el.getBoundingClientRect();
+          if (!r.width) continue;
+          if (right !== null) {
+            var gap = r.left - right;
+            if (gap < minGap) minGap = gap;
+          }
+          right = r.right;
+        }
+        return minGap === Infinity || minGap >= 24;
       }
 
       function update() {
