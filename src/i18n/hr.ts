@@ -766,7 +766,7 @@ export const hr = {
     meta: {
       title: 'KontoMatrix - Unos i Skeniranje Računa za Urede | HM Digital',
       h1: 'Automatski unos i skeniranje računa za računovodstvene urede',
-      description: 'Klijenti (ili vi za njih) slikaju račune mobitelom, aplikacija KontoMatrix pročita OIB, iznos, datum i stavke (PDV 25/13/5/0), a vi jednim klikom izvozite u Minimax, PANTHEON, Synesis ili Luceed. Od 10 EUR po klijentu mjesečno.'
+      description: 'KontoMatrix čita OIB, iznos, datum, PDV i stavke sa slike računa, a vi ih jednim klikom izvezete u svoj program. Od 10 EUR po klijentu mjesečno.'
     },
     hero: {
       badge: 'KONTOMATRIX · RAČUNOVODSTVENI UREDI · HRVATSKA',
@@ -946,8 +946,8 @@ export const hr = {
 
   medicalLanding: {
     meta: {
-      title: 'Program za Ordinacije i Poliklinike sa CEZIH Integracijom | HM Digital',
-      description: 'Cloud program za ordinacije i poliklinike sa CEZIH integracijom. e-Nalaz, MBO. Rok 1.1.2027. Besplatan probni period od 14 dana.'
+      title: 'CMS za poliklinike i ordinacije s CEZIH integracijom | HM Digital',
+      description: 'Cloud program za ordinacije i poliklinike: e-karton, e-Nalaz i CEZIH integracija. Rok za spajanje je 1.1.2027. Isprobajte besplatno 14 dana.'
     },
     urgencyBar: {
       before: 'CEZIH povezivanje je zakonska obveza - rok za privatne ordinacije: 1. siječnja 2027.',
@@ -1874,9 +1874,9 @@ export const hr = {
 
   unosGuide: {
     meta: {
-      title: 'Kako Ubrzati Unos Primljenih Računa (Bez Zamjene Programa) | HM Digital',
+      title: 'Kako ubrzati unos primljenih računa | HM Digital',
       h1: 'Kako ubrzati unos primljenih računa - bez zamjene programa',
-      description: 'Praktični vodič za računovodstvene urede: 7 koraka za brži unos odmah, usporedba ručnog unosa, OCR-a u programu i samostalne aplikacije - bez mijenjanja programa.',
+      description: '7 koraka za brži unos odmah, bez zamjene programa: usporedba ručnog unosa, OCR-a u programu i samostalne aplikacije.',
       datePublished: '2026-09-26',
       dateModified: '2026-09-26',
       dateModifiedDisplay: 'Ažurirano: 26. rujna 2026.',
@@ -2002,9 +2002,9 @@ export const hr = {
 
   cezihChoose: {
     meta: {
-      title: 'Kako Odabrati CEZIH Softver 2026 - Vodič za Ordinacije | HM Digital',
+      title: 'Kako odabrati CEZIH softver 2026: vodič | HM Digital',
       h1: 'Kako odabrati CEZIH softver 2026: praktični vodič za ordinacije i poliklinike',
-      description: 'Kako odabrati CEZIH softver 2026: provjera na službenom popisu ovjerenih rješenja, 7 kriterija, cloud ili lokalni server, pitanja o cijeni i checklist za sastanak s dobavljačem.',
+      description: 'Vodič za ordinacije i poliklinike: provjera na službenom popisu ovjerenih rješenja, 7 kriterija, cloud ili lokalni server i pitanja o cijeni.',
       datePublished: '2026-09-26',
       dateModified: '2026-09-26',
       dateModifiedDisplay: 'Ažurirano: 26. rujna 2026.',
@@ -2153,8 +2153,8 @@ export const hr = {
   },
   fiskalizacijaGuide: {
     meta: {
-      title: 'Fiskalizacija 2.0 i e-Računi: JIR, ZKI i QR kod objašnjeni | HM Digital',
-      description: 'Fiskalizacija 2.0 i e-Računi objašnjeni praktično: obveze od 1.1.2026. i 1.1.2027., JIR, ZKI i QR kod, priprema u 5 koraka i kazne. Vodič HM Digitala.',
+      title: 'Fiskalizacija 2.0 i e-Računi: JIR, ZKI i QR kod | HM Digital',
+      description: 'Fiskalizacija 2.0 i e-Računi objašnjeni praktično: obveze od 1.1.2026. i 1.1.2027., JIR, ZKI i QR kod, priprema u 5 koraka i kazne.',
       datePublished: '2026-09-26',
       dateModified: '2026-09-26',
       authorName: 'Hrvoje Matošević',
