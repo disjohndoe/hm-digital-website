@@ -155,14 +155,17 @@ export const en = {
   pricing: {
     title: 'Pricing',
     subtitle: 'Indicative pricing - the final quote depends on scope and requirements',
+    anchorLabel: 'Price on 10 Sep 2026',
     startup: {
       name: 'Startup',
       price: 'from €499',
+      anchor: '€499',
       desc: 'MVP, landing pages and simple web applications for a quick start and rapid success.'
     },
     smb: {
       name: 'SMB',
       price: 'from €1,499',
+      anchor: '€1,499',
       desc: 'Webshops, ERP/internal systems, integrations and automation for small and medium businesses.'
     },
     enterprise: {
@@ -178,78 +181,91 @@ export const en = {
     headers: {
       service: 'Service',
       unit: 'Unit',
-      price: 'Price'
+      price: 'Price',
+      anchor: 'Price on 10 Sep 2026'
     },
     bulkScanning: {
       service: 'Bulk Document Scanning (loose sheets, A4/A3)',
       unit: 'per page',
       price: '€0.05 - €0.10',
+      anchor: '€0.05 - €0.10',
       note: 'For large volumes (hundreds or thousands of pages). Lower end for >10k pages in standard condition; higher end for smaller batches or if handling required. Includes basic PDF output.'
     },
     smallBatch: {
       service: 'Small Batch Scanning (<100 pages)',
       unit: 'per page (min fee €10)',
       price: '€0.10 - €0.20',
+      anchor: '€0.10 - €0.20',
       note: 'Applies to small jobs - e.g. scanning 20 pages might be €0.15 each. Minimum charge €10 to cover setup time.'
     },
     bookNonDestructive: {
       service: 'Book Scanning - Non-Destructive (A3 or smaller)',
       unit: 'per page',
       price: '€0.30 - €0.60',
+      anchor: '€0.30 - €0.60',
       note: 'Using overhead scanner, careful page handling. Price depends on total pages and fragility. (~€0.30 for simpler books in bulk, up to €0.60 for very delicate or low-volume projects). Physical book remains intact.'
     },
     ocr: {
       service: 'OCR Text Recognition (searchable PDF)',
       unit: 'add-on per page',
       price: '€0.03 - €0.08',
+      anchor: '€0.03 - €0.08',
       note: 'Added on if not included. Can be waived for large jobs or charged at lower end (~€0.03) if text is easy. Higher end if complex layouts or languages.'
     },
     indexing: {
       service: 'Indexing & Metadata Entry',
       unit: 'per document or per hour',
       price: '€0.20 - €0.50 per page or ~€15/hour',
+      anchor: '€0.20 - €0.50 per page or ~€15/hour',
       note: 'Detailed indexing includes naming files according to your scheme, categorizing by document types, adding metadata (date, document number, subject) and creating a searchable structure for easy retrieval.'
     },
     archiveOrganization: {
       service: 'Physical Archive Organization (pre-scan or post-scan)',
       unit: 'per archive box (or meter)',
       price: '€5 - €10 per box',
+      anchor: '€5 - €10 per box',
       note: 'Sorting, removing staples, refiling documents. Can estimate ~€5 per standard binder or box if moderately organized, more if papers are very disordered (20% surcharge for unsorted docs). Alternatively €30-€40/hour for on-site archive sorting.'
     },
     onSiteScanning: {
       service: 'On-Site Scanning Service',
       unit: 'per day + per page',
       price: '€50-€250 per day + std. page rates',
+      anchor: '€50-€250 per day + std. page rates',
       note: 'Charge a setup/travel fee per day on-site (covers transport, equipment setup and idle time) plus the normal per-page rates (with possible premium if environment slows work). Prices vary by distance.'
     },
     dmsSetup: {
       service: 'Document Management System (DMS) Setup',
       unit: 'per project',
       price: '€500+ one-time',
+      anchor: '€500+ one-time',
       note: 'This could include installing or configuring a DMS for the client. The price can vary widely (€500 for a small setup to €2000+ for complex integration). If providing a custom software or reseller solution, factor in any license costs.'
     },
     cloudHosting: {
       service: 'Digital Archive Hosting (optional cloud service)',
       unit: 'per GB per month',
       price: '~€6 - €10',
+      anchor: '~€6 - €10',
       note: 'If you offer cloud storage of scanned files, a reference point is Fina\'s €6.64/GB/month. You might charge a similar flat rate that includes backup and access. Alternatively, offer to set up files on client\'s own cloud at no charge beyond scanning.'
     },
     basicTraining: {
       service: 'Basic User Training',
       unit: 'per session',
       price: 'Free with digitization service',
+      anchor: 'Free with digitization service',
       note: 'Introductory education for employees on using the digital archive (searching, folder structure, basic document management rules).'
     },
     advancedTraining: {
       service: 'Advanced Training & Education',
       unit: 'per hour or per day',
       price: '€30/hour or €200/day',
+      anchor: '€30/hour or €200/day',
       note: 'Detailed workshop on digital archiving rules, working with software solutions (DMS systems, e-Archive), data security and legal frameworks (GDPR, etc.).'
     },
     recordsConsulting: {
       service: 'Records Management Consulting',
       unit: 'per hour or per day',
       price: '€40/hour or €250/day',
+      anchor: '€40/hour or €250/day',
       note: 'Analysis of existing document management systems, optimization proposals, classification and digitization of archives, including creation of archiving policies.'
     },
     disclaimer: 'All prices are indicative. The final offer depends on the scope and specific requirements of the project.'
@@ -843,6 +859,7 @@ export const en = {
       colModel: 'Manual entry',
       colSuite: 'In-program OCR',
       colKonto: 'KontoMatrix',
+      anchorNote: 'Price on 10 Sep 2026: 10 EUR per active client (unchanged).',
       rows: [
         { label: 'Works with multiple programs', model: 'No - you re-enter into each one', suite: 'No - only inside that program', konto: 'Yes: Synesis, PANTHEON, Minimax, Luceed, SAP (+ CSV/XML)' },
         { label: "Clients' paper invoices", model: 'You type them in', suite: 'You scan into that program', konto: 'Client (or you) snaps a photo with the free app' },
@@ -873,7 +890,8 @@ export const en = {
       perClient: '10 EUR per month per active client',
       minimum: 'Minimum 50 EUR per month per office',
       note: 'You only pay for clients who actually send invoices. No hidden costs, no long-term contract.',
-      roi: '10 EUR per client is less than 45 minutes of your work.'
+      roi: '10 EUR per client is less than 45 minutes of your work.',
+      anchor: 'Price on 10 Sep 2026: 10 EUR per month per active client · minimum 50 EUR per month per office'
     },
     faq: {
       title: 'Frequently asked questions',
@@ -883,7 +901,7 @@ export const en = {
         { q: 'What does the app read from an invoice automatically?', a: 'It recognizes the OIB, amount, date and line items, including VAT rates 25/13/5/0 %. You just review, correct if needed, and confirm before export.' },
         { q: 'What if a client doesn\'t send invoices on time?', a: 'Automatic reminders chase your clients until the invoices arrive. No more third email to the same client in the same month.' },
         { q: 'What if my client doesn\'t have a smartphone?', a: 'No problem. The client can also send the invoice by email, or bring a paper invoice that you photograph. The mobile app is just the fastest path - it isn\'t required.' },
-        { q: 'How much does it cost?', a: '10 EUR per month per active client - you only pay for clients who actually send invoices that month. The monthly minimum is 50 EUR per office, with no long-term contract or hidden costs.' },
+        { q: 'How much does it cost?', a: '10 EUR per month per active client - you only pay for clients who actually send invoices that month. The monthly minimum is 50 EUR per office, with no long-term contract or hidden costs. Prices are unchanged since 10 Sep 2026.' },
         { q: 'Is my clients\' OIB protected?', a: 'Yes. All data is held on servers in the European Union, encrypted, with FINA and ZKI compliance. GDPR articles 15, 17 and 21 are built into the system - including the right to access, erasure and data portability.' },
         { q: 'How long does setup take for my office?', a: 'Usually one working day. We\'ll show you in a 10-minute demo exactly what it looks like for your office and your program - no obligation.' }
       ]
@@ -1975,7 +1993,7 @@ export const en = {
         { q: 'Is OCR reliable for Croatian invoices?', a: 'Modern OCR reliably recognizes the OIB, amount, date and line items of an invoice, including VAT rates. Still, best practice is for the accountant to review and confirm every invoice before posting - automation replaces typing, not responsibility.' },
         { q: 'What about paper invoices?', a: 'They still exist. That is why any serious intake flow has a channel for them: the client photographs the invoice with a phone or sends it by email, and paper brought into the office is photographed by the staff. All channels end in one place.' },
         { q: 'How does this work with e-Invoices?', a: 'From 1 January 2026 VAT registrants exchange e-Invoices, and from 1 January 2027 the obligation extends beyond VAT. An e-Invoice is structured data, so it does not need OCR - its fields are taken over directly.' },
-        { q: 'How much does a standalone invoice entry app cost?', a: 'Our KontoMatrix is charged at 10 EUR per month per active client (the one actually sending invoices that month), with a 50 EUR monthly minimum per office and no long-term contract.' }
+        { q: 'How much does a standalone invoice entry app cost?', a: 'Our KontoMatrix is charged at 10 EUR per month per active client (the one actually sending invoices that month), with a 50 EUR monthly minimum per office and no long-term contract. Prices are unchanged since 10 Sep 2026.' }
       ]
     },
     cta: {

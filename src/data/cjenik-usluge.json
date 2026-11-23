@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "obveznik": "HM Digital, obrt za programiranje i digitalne usluge, vl. Hrvoje Matošević",
+    "oib": "15881939647",
+    "brojPohrane": 1,
+    "datumVrijeme": "2026-11-23T12:00",
+    "baznaDatum": "10.9.2026.",
+    "napomena": "Bazna (sidrena) cijena = cijena na 10.9.2026., neizmijenjena za sve stavke. Usluge s cijenom po dogovoru (Enterprise, medicinski softver) nisu u cjeniku jer se cijena formira individualno (iznimka po Pravilniku NN 132/2026)."
+  },
+  "usluge": [
+    { "naziv": "Razvoj softvera - paket Startup", "cijena": "od 499 EUR", "bazna": "od 499 EUR" },
+    { "naziv": "Razvoj softvera - paket SMB", "cijena": "od 1499 EUR", "bazna": "od 1499 EUR" },
+    { "naziv": "Masovno skeniranje dokumenata (labavi listovi, A4/A3) - po stranici", "cijena": "0,05 - 0,10 EUR", "bazna": "0,05 - 0,10 EUR" },
+    { "naziv": "Skeniranje malih serija (do 100 stranica) - po stranici, min. naknada 10 EUR", "cijena": "0,10 - 0,20 EUR", "bazna": "0,10 - 0,20 EUR" },
+    { "naziv": "Skeniranje knjiga - ne-destruktivno (A3 ili manje) - po stranici", "cijena": "0,30 - 0,60 EUR", "bazna": "0,30 - 0,60 EUR" },
+    { "naziv": "OCR prepoznavanje teksta (pretraživi PDF) - dodatak po stranici", "cijena": "0,03 - 0,08 EUR", "bazna": "0,03 - 0,08 EUR" },
+    { "naziv": "Indeksiranje i unos metapodataka - po stranici ili po satu", "cijena": "0,20 - 0,50 EUR po stranici ili ~15 EUR/sat", "bazna": "0,20 - 0,50 EUR po stranici ili ~15 EUR/sat" },
+    { "naziv": "Organizacija fizičkog arhiva - po arhivskoj kutiji", "cijena": "5 - 10 EUR po kutiji", "bazna": "5 - 10 EUR po kutiji" },
+    { "naziv": "Skeniranje na licu mjesta - po danu + po stranici", "cijena": "50 - 250 EUR po danu + standardne cijene po stranici", "bazna": "50 - 250 EUR po danu + standardne cijene po stranici" },
+    { "naziv": "Postavljanje sustava za upravljanje dokumentima (DMS) - po projektu", "cijena": "od 500 EUR jednokratno", "bazna": "od 500 EUR jednokratno" },
+    { "naziv": "Postavljanje digitalnog arhiva u cloud-u - po GB mjesečno", "cijena": "~6 - 10 EUR po GB/mjesečno", "bazna": "~6 - 10 EUR po GB/mjesečno" },
+    { "naziv": "Osnovna obuka korisnika - po sesiji", "cijena": "besplatno uz uslugu digitalizacije", "bazna": "besplatno uz uslugu digitalizacije" },
+    { "naziv": "Napredna obuka i edukacija - po satu ili po danu", "cijena": "30 EUR/sat ili 200 EUR/dan", "bazna": "30 EUR/sat ili 200 EUR/dan" },
+    { "naziv": "Savjetovanje o upravljanju zapisima - po satu ili po danu", "cijena": "40 EUR/sat ili 250 EUR/dan", "bazna": "40 EUR/sat ili 250 EUR/dan" },
+    { "naziv": "KontoMatrix - unos i skeniranje računa (mjesečna pretplata)", "cijena": "10 EUR mjesečno po aktivnom klijentu, minimalno 50 EUR mjesečno po uredu", "bazna": "10 EUR mjesečno po aktivnom klijentu, minimalno 50 EUR mjesečno po uredu" }
+  ]
+}

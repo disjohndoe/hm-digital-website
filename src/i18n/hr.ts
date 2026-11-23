@@ -155,14 +155,17 @@ export const hr = {
   pricing: {
     title: 'Cjenik',
     subtitle: 'Orijentacijske cijene - konačna ponuda ovisi o opsegu i zahtjevima',
+    anchorLabel: 'Cijena na 10. 9. 2026.',
     startup: {
       name: 'Startup',
       price: 'Već od 499 €',
+      anchor: '499 €',
       desc: 'MVP, landing stranice i jednostavne web aplikacije za brzi start.'
     },
     smb: {
       name: 'SMB',
       price: 'Već od 1499 €',
+      anchor: '1499 €',
       desc: 'Webshopovi, ERP/interni sustavi, integracije i automatizacije za mala i srednja poduzeća.'
     },
     enterprise: {
@@ -178,78 +181,91 @@ export const hr = {
     headers: {
       service: 'Usluga',
       unit: 'Jedinica',
-      price: 'Cijena'
+      price: 'Cijena',
+      anchor: 'Cijena na 10. 9. 2026.'
     },
     bulkScanning: {
       service: 'Masovno skeniranje dokumenata (labavi listovi, A4/A3)',
       unit: 'po stranici',
       price: '0,05 € - 0,10 €',
+      anchor: '0,05 € - 0,10 €',
       note: 'Za velike volumene (stotine ili tisuće stranica). Donja granica za >10k stranica u standardnom stanju; gornja za manje serije ili ako je potrebno dodatno rukovanje. Uključuje osnovni PDF izlaz.'
     },
     smallBatch: {
       service: 'Skeniranje malih serija (<100 stranica)',
       unit: 'po stranici (min. naknada 10 €)',
       price: '0,10 € - 0,20 €',
+      anchor: '0,10 € - 0,20 €',
       note: 'Primjenjuje se na manje poslove - npr. skeniranje 20 stranica može biti 0,15 € po stranici. Minimalna naknada 10 € za pokriće vremena postavljanja.'
     },
     bookNonDestructive: {
       service: 'Skeniranje knjiga - ne-destruktivno (A3 ili manje)',
       unit: 'po stranici',
       price: '0,30 € - 0,60 €',
+      anchor: '0,30 € - 0,60 €',
       note: 'Korištenje nadstrešnog skenera, pažljivo rukovanje stranicama. Cijena ovisi o ukupnom broju stranica i krhkosti. (~0,30 € za jednostavnije knjige u bulk-u, do 0,60 € za vrlo osjetljive ili niskovolumne projekte). Fizička knjiga ostaje netaknuta.'
     },
     ocr: {
       service: 'OCR prepoznavanje teksta (pretraživi PDF)',
       unit: 'dodatak po stranici',
       price: '0,03 € - 0,08 €',
+      anchor: '0,03 € - 0,08 €',
       note: 'Dodaje se ako nije uključeno. Može se izuzeti za velike poslove ili naplaćivati na donjoj granici (~0,03 €) ako je tekst lagan. Viša granica ako su složeni layouti ili jezici.'
     },
     indexing: {
       service: 'Indeksiranje i unos metapodataka',
       unit: 'po dokumentu ili po satu',
       price: '0,20 € - 0,50 € po stranici ili ~15 €/sat',
+      anchor: '0,20 € - 0,50 € po stranici ili ~15 €/sat',
       note: 'Detaljno indeksiranje uključuje imenovanje datoteka prema vašoj shemi, kategorizaciju po tipovima dokumenata, dodavanje metapodataka (datum, broj dokumenta, predmet) i stvaranje pretražive strukture za jednostavno pronalaženje.'
     },
     archiveOrganization: {
       service: 'Organizacija fizičkog arhiva (prije ili poslije skeniranja)',
       unit: 'po arhivskoj kutiji (ili metru)',
       price: '5 € - 10 € po kutiji',
+      anchor: '5 € - 10 € po kutiji',
       note: 'Sortiranje, uklanjanje spajalica, ponovno arhiviranje dokumenata. Može se procijeniti ~5 € po standardnom vezu ili kutiji ako je umjereno organizirano, više ako su papiri vrlo neorganizirani (20 % nadoplata za nesortirane dokumente). Alternativno 30-40 €/sat za sortiranje arhiva na licu mjesta.'
     },
     onSiteScanning: {
       service: 'Skeniranje na licu mjesta',
       unit: 'po danu + po stranici',
       price: '50 - 250 € po danu + standardne cijene po stranici',
+      anchor: '50 - 250 € po danu + standardne cijene po stranici',
       note: 'Naknada za postavljanje/putovanje po danu na licu mjesta (pokriva prijevoz, postavljanje opreme i vrijeme mirovanja) plus normalne cijene po stranici (s mogućom premijom ako okolina usporava rad). Cijene variraju ovisno o udaljenosti.'
     },
     dmsSetup: {
       service: 'Postavljanje sustava za upravljanje dokumenata (DMS)',
       unit: 'po projektu',
       price: '500+ € jednokratno',
+      anchor: '500+ € jednokratno',
       note: 'Može uključivati instalaciju ili konfiguraciju DMS-a. Cijena može biti vrlo različita (500 € za mali setup do 2000+ € za složenu integraciju).'
     },
     cloudHosting: {
       service: 'Postavljanje digitalnog arhiva u cloud-u',
       unit: 'po GB po mjesecu',
       price: '~6 € - 10 €',
+      anchor: '~6 € - 10 €',
       note: 'Nudimo ovu uslugu u sklopu našeg digitalnog ureda (digitalni-ured.hr).'
     },
     basicTraining: {
       service: 'Osnovna obuka korisnika',
       unit: 'po sesiji',
       price: 'Besplatno uz uslugu digitalizacije',
+      anchor: 'Besplatno uz uslugu digitalizacije',
       note: 'Uvodna edukacija za zaposlenike o korištenju digitalnog arhiva (pretraživanje, struktura mapa, osnovna pravila upravljanja dokumentima).'
     },
     advancedTraining: {
       service: 'Napredna obuka i edukacija',
       unit: 'po satu ili po danu',
       price: '30 €/sat ili 200 €/dan',
+      anchor: '30 €/sat ili 200 €/dan',
       note: 'Detaljna radionica o pravilima digitalnog arhiviranja, radu sa softverskim rješenjima (DMS sustavi, e-Arhiva), sigurnosti podataka i pravnim okvirima (GDPR itd.).'
     },
     recordsConsulting: {
       service: 'Savjetovanje o upravljanju zapisima',
       unit: 'po satu ili po danu',
       price: '40 €/sat ili 250 €/dan',
+      anchor: '40 €/sat ili 250 €/dan',
       note: 'Analiza postojećeg sustava upravljanja dokumentima, prijedlozi za optimizaciju, klasifikaciju i digitalizaciju arhive, uključujući izradu pravilnika o arhiviranju.'
     },
     disclaimer: 'Sve cijene su orijentacijske. Konačna ponuda ovisi o opsegu i specifičnim zahtjevima projekta.'
@@ -843,6 +859,7 @@ export const hr = {
       colModel: 'Ručni unos',
       colSuite: 'OCR ugrađen u program',
       colKonto: 'KontoMatrix',
+      anchorNote: 'Cijena na 10. 9. 2026.: 10 EUR po aktivnom klijentu (nepromijenjena).',
       rows: [
         { label: 'Radi li uz više programa', model: 'Ne - unosite u svaki posebno', suite: 'Ne - samo unutar tog programa', konto: 'Da: Synesis, PANTHEON, Minimax, Luceed, SAP (+ CSV/XML)' },
         { label: 'Papirnati računi klijenata', model: 'Vi ih tipkate', suite: 'Vi ih skenirate u taj program', konto: 'Klijent (ili vi) ih slika mobitelom (besplatna aplikacija)' },
@@ -873,7 +890,8 @@ export const hr = {
       perClient: '10 EUR mjesečno po aktivnom klijentu',
       minimum: 'Minimum 50 EUR mjesečno po uredu',
       note: 'Plaćate samo za klijente koji stvarno šalju račune. Bez skrivenih troškova, bez dugoročnog ugovora.',
-      roi: '10 EUR po klijentu je manje od 45 minuta vašeg rada.'
+      roi: '10 EUR po klijentu je manje od 45 minuta vašeg rada.',
+      anchor: 'Cijena na 10. 9. 2026.: 10 EUR mjesečno po aktivnom klijentu · minimum 50 EUR mjesečno po uredu'
     },
     faq: {
       title: 'Česta pitanja',
@@ -883,7 +901,7 @@ export const hr = {
         { q: 'Što aplikacija automatski pročita s računa?', a: 'Prepoznaje OIB, iznos, datum i stavke računa, uključujući PDV stope 25/13/5/0 %. Vi podatke samo pregledate, po potrebi ispravite i potvrdite prije izvoza.' },
         { q: 'Što ako klijent ne pošalje račune na vrijeme?', a: 'Automatski podsjetnici ganjaju klijente umjesto vas sve dok računi ne stignu. Više nema trećeg maila istom klijentu u istom mjesecu.' },
         { q: 'Što ako moj klijent nema pametni telefon?', a: 'Nije problem. Račun može poslati i e-mailom, ili donijeti papirnati račun koji vi fotografirate. Mobilna aplikacija je samo najbrži put, nije obavezna.' },
-        { q: 'Koliko košta?', a: '10 EUR mjesečno po aktivnom klijentu - plaćate samo klijente koji taj mjesec stvarno šalju račune. Mjesečni minimum je 50 EUR po uredu, bez dugoročnog ugovora ni skrivenih troškova.' },
+        { q: 'Koliko košta?', a: '10 EUR mjesečno po aktivnom klijentu - plaćate samo klijente koji taj mjesec stvarno šalju račune. Mjesečni minimum je 50 EUR po uredu, bez dugoročnog ugovora ni skrivenih troškova. Cijene su neizmijenjene od 10. 9. 2026.' },
         { q: 'Je li OIB mojih klijenata zaštićen?', a: 'Da. Svi podaci nalaze se na poslužiteljima u Europskoj uniji, šifrirani, s usklađenošću prema FINA i ZKI. GDPR članci 15, 17 i 21 ugrađeni su u sustav - uključujući pravo na pristup, brisanje i prijenos podataka.' },
         { q: 'Koliko traje ugradnja za moj ured?', a: 'Obično jedan radni dan. Pokažemo vam na prezentaciji od 10 minuta kako točno to izgleda za vaš ured i vaš program - bez obveze.' }
       ]
@@ -1961,7 +1979,7 @@ export const hr = {
         { q: 'Je li OCR pouzdan za hrvatske račune?', a: 'Suvremeni OCR pouzdano prepoznaje OIB, iznos, datum i stavke računa, uključujući PDV stope. Ipak, najbolja praksa je da računovođa svaki račun pregleda i potvrdi prije knjiženja - automatizacija zamjenjuje tipkanje, ne odgovornost.' },
         { q: 'Što je s papirnatim računima?', a: 'Postoje i dalje. Zato svaki ozbiljan tijek predaje računa ima i kanal za njih: klijent fotografira račun mobitelom ili ga pošalje e-poštom, a papir donesen u ured fotografira osoblje ureda. Svi kanali završavaju na jednom mjestu.' },
         { q: 'Kako ovo radi s e-Računima?', a: 'Od 1. siječnja 2026. PDV obveznici međusobno razmjenjuju e-Račune, a od 1. siječnja 2027. obveza se širi izvan PDV-a. e-Račun je strukturiran podatak pa ga nije potrebno čitati OCR-om - njegova polja se preuzimaju izravno.' },
-        { q: 'Koliko košta samostalna aplikacija za unos računa?', a: 'Naš KontoMatrix naplaćuje se 10 EUR mjesečno po aktivnom klijentu (onome koji taj mjesec stvarno šalje račune), uz mjesečni minimum 50 EUR po uredu, bez dugoročnog ugovora.' }
+        { q: 'Koliko košta samostalna aplikacija za unos računa?', a: 'Naš KontoMatrix naplaćuje se 10 EUR mjesečno po aktivnom klijentu (onome koji taj mjesec stvarno šalje račune), uz mjesečni minimum 50 EUR po uredu, bez dugoročnog ugovora. Cijene su neizmijenjene od 10. 9. 2026.' }
       ]
     },
     cta: {

@@ -23,7 +23,8 @@ const t = getTranslations(locale);
       <!-- Startup -->
       <Card padding="xl" class="h-full flex flex-col">
         <h3 class="text-xl font-semibold text-slate-900 mb-2">{t.pricing.startup.name}</h3>
-        <p class="text-3xl font-bold text-primary-600 mb-4">{t.pricing.startup.price}</p>
+        <p class="text-3xl font-bold text-primary-600 mb-1">{t.pricing.startup.price}</p>
+        <p class="text-xs text-slate-500 mb-4">{t.pricing.anchorLabel}: {t.pricing.startup.anchor}</p>
         <p class="text-slate-600 mb-6">{t.pricing.startup.desc}</p>
         <Button href={locale === 'hr' ? '/kontakt' : '/en/contact'} variant="outline" fullWidth class="mt-auto">{t.pricing.contactUs}</Button>
       </Card>
@@ -31,7 +32,8 @@ const t = getTranslations(locale);
       <!-- SMB -->
       <Card padding="xl" class="h-full flex flex-col">
         <h3 class="text-xl font-semibold text-slate-900 mb-2">{t.pricing.smb.name}</h3>
-        <p class="text-3xl font-bold text-primary-600 mb-4">{t.pricing.smb.price}</p>
+        <p class="text-3xl font-bold text-primary-600 mb-1">{t.pricing.smb.price}</p>
+        <p class="text-xs text-slate-500 mb-4">{t.pricing.anchorLabel}: {t.pricing.smb.anchor}</p>
         <p class="text-slate-600 mb-6">{t.pricing.smb.desc}</p>
         <Button href={locale === 'hr' ? '/kontakt' : '/en/contact'} variant="outline" fullWidth class="mt-auto">{t.pricing.contactUs}</Button>
       </Card>
