@@ -976,36 +976,17 @@ export const hr = {
         'Status možete neovisno provjeriti na službenoj CEZIH stranici.'
       ]
     },
-    problem: {
-      title: 'Tri razloga zašto vaša ordinacija još uvijek nije u skladu sa zakonom',
-      subtitle: 'Razlozi su najčešće tehnički ili administrativni - i rješavaju se u danima, ne mjesecima.',
-      deadline: {
-        title: 'Zakonski okvir i rokovi',
-        desc: 'Zakon o podacima i informacijama u zdravstvu (NN 14/2019, čl. 28) obvezuje sve pružatelje zdravstvene zaštite na uključivanje u CEZIH. Rok za privatne ordinacije odredilo je Ministarstvo zdravstva: 1. siječnja 2027. Nakon roka primjenjuju se novčane kazne za prekršaj.'
-      },
-      legacy: {
-        title: 'Vaš softver radi - ali radi protiv vas',
-        desc: 'Većina certificiranih sustava vezuje vas za jedno računalo u ordinaciji, a za svako ažuriranje trebate informatičara. Karton ne možete pogledati ni od kuće, ni s mobitela između pacijenata.'
-      },
-      cloudNoCezih: {
-        title: 'Cloud platforme bez CEZIH certifikacije',
-        desc: 'Neke cloud platforme izgledaju moderno, ali nemaju CEZIH ovjeru. Bez ovjere kroz njih nije moguća zakonski valjana razmjena podataka - provjerite službeni popis na cezih.hr.'
-      }
-    },
     bridge: {
       title: 'Niste postali liječnik da biste rješavali IT probleme.',
       desc: 'Krajnji rok za povezivanje na CEZIH je 1. siječnja 2027. (rok Ministarstva zdravstva). Napravili smo sustav koji rješava CEZIH u pozadini - dok vi radite ono u čemu ste stručni.',
       guideLink: 'Spremate se za CEZIH? Pročitajte vodič: rok produljen na 1. siječnja 2027. →',
       deadlineLink: 'Potvrđen novi rok? Provjerite činjenice o CEZIH roku 1. siječnja 2027. →'
     },
-    disambiguation: {
-      title: 'CEZIH, iskaznica ili potvrda - što je što?',
-      rows: [
-        { term: 'CEZIH', desc: 'Centralni zdravstveni informacijski sustav RH. Putem njega izdajete e-Recepte, e-Uputnice i primate e-Nalaze.' },
-        { term: 'Iskaznica', desc: 'Iskaznica ovlaštenog zdravstvenog radnika: elektronička iskaznica kojom se liječnik prijavljuje u CEZIH. Od 1.7.2026. prijava ide preko novih iskaznica; stare HZZO pametne kartice više ne rade.' },
-        { term: 'Potvrda', desc: 'Potvrda o zdravstvenom osiguranju: dokument kojim pacijenti dokazuju osiguranje - s prijavom u CEZIH nema veze.' }
-      ],
-      caution: 'Iskaznicu nabavlja liječnik osobno preko svoje komore - softver je ne zamjenjuje i ne možemo je nabaviti umjesto vas. Sve ostalo postavljamo mi.'
+    video: {
+      title: 'Pogledajte kako naš softver radi u praksi',
+      subtitle: 'Od pretrage pacijenta do e-Nalaza poslanog u CEZIH: cijeli postupak u jednom sučelju.',
+      note: 'Snimka stvarne aplikacije s izmišljenim podacima, u svrhu demonstracije. Zvuk uključite gumbom zvučnika na videu.',
+      ariaLabel: 'Video: slanje e-Nalaza u CEZIH iz kartona pacijenta'
     },
     howItWorks: {
       title: 'Kako radi: od demo do prvog e-Nalaza',
@@ -1018,7 +999,7 @@ export const hr = {
     },
     audiences: {
       title: 'Za koga je HM Medical?',
-      intro: 'Za privatne ordinacije i poliklinike u Hrvatskoj, od solo prakse do tima od 15 korisnika.',
+      intro: 'Za privatne ordinacije i poliklinike u Hrvatskoj, od solo prakse do tima od 15 korisnika i više.',
       staffTitle: 'Za osoblje koje svaki dan radi u programu',
       staff: [
         'Postavimo sve umjesto vas, daljinski i besplatno: sustav, korisničke račune, CEZIH integraciju. Ordinacija radi bez prekida.',
@@ -1173,17 +1154,7 @@ export const hr = {
           { title: 'Obuka osoblja', desc: 'Video obuka za svakog korisnika - snimke dostupne za kasniji pregled' },
           { title: 'CEZIH aktivacija', desc: 'Remote instalacija local agenta, AKD kartica test, postavljanje Certilia certifikata za potpisivanje, VPN konfiguracija - sve do prvog uspješnog nalaza' },
           { title: '30 dana premium podrška', desc: 'Prioritetna podrška telefonom i emailom prvih 30 dana nakon pokretanja. Podrška izravno od razvojnih inženjera, telefonom i emailom. Na telefon se u pravilu javljamo odmah, a hitnim situacijama nastojimo odgovoriti i izvan radnog vremena.' }
-        ],
-        onSite: {
-          title: 'Želite da dođemo osobno?',
-          desc: 'Želite li naš dolazak u ordinaciju, implementacija na lokaciji moguća je uz naknadu: putni troškovi i satnice po dogovoru.',
-          zones: [
-            { name: 'Slavonija i okolica', price: 'Po dogovoru' },
-            { name: 'Zagreb i središnja HR', price: 'Po dogovoru' },
-            { name: 'Dalmacija i Istra', price: 'Po dogovoru' }
-          ],
-          note: 'Cijena po dogovoru - ovisno o lokaciji, veličini ordinacije i opsegu implementacije. Uključuje putne troškove, dnevnicu i hands-on implementaciju na lokaciji.'
-        }
+        ]
       }
     },
     cms: {

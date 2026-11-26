@@ -151,59 +151,6 @@ const caseStudyBullets = [
     </div>
   </section>
 
-  <!-- 2c. Disambiguation: CEZIH, ID card, insurance certificate -->
-  <section class="py-16 lg:py-24 bg-slate-50">
-    <div class="container-custom max-w-4xl">
-      <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-8 text-center">{m.disambiguation.title}</h2>
-      <div class="space-y-4">
-        {m.disambiguation.rows.map((row) => (
-          <div class="bg-white border border-slate-200 rounded-lg p-5">
-            <h3 class="text-lg font-semibold text-slate-900 mb-1">{row.term}</h3>
-            <p class="text-slate-600 text-sm leading-relaxed">{row.desc}</p>
-          </div>
-        ))}
-      </div>
-      <p class="mt-6 text-sm text-slate-700 bg-amber-50 border border-amber-200 rounded-lg p-4 leading-relaxed">{m.disambiguation.caution}</p>
-    </div>
-  </section>
-
-  <!-- 3. Problem Statement -->
-  <section class="py-16 lg:py-24 bg-white" id="mogucnosti">
-    <div class="container-custom">
-      <div class="text-center mb-12">
-        <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">
-          {m.problem.title}
-        </h2>
-        <p class="text-lg text-slate-600 max-w-3xl mx-auto">
-          {m.problem.subtitle}
-        </p>
-      </div>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
-        <Card padding="lg">
-          <div class="w-10 h-10 bg-red-100 rounded-lg flex items-center justify-center mb-4">
-            <svg class="w-5 h-5 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-          </div>
-          <h3 class="text-lg font-semibold text-slate-900 mb-2">{m.problem.deadline.title}</h3>
-          <p class="text-slate-600 text-sm">{m.problem.deadline.desc}</p>
-        </Card>
-        <Card padding="lg">
-          <div class="w-10 h-10 bg-amber-100 rounded-lg flex items-center justify-center mb-4">
-            <svg class="w-5 h-5 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
-          </div>
-          <h3 class="text-lg font-semibold text-slate-900 mb-2">{m.problem.legacy.title}</h3>
-          <p class="text-slate-600 text-sm">{m.problem.legacy.desc}</p>
-        </Card>
-        <Card padding="lg">
-          <div class="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
-            <svg class="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path></svg>
-          </div>
-          <h3 class="text-lg font-semibold text-slate-900 mb-2">{m.problem.cloudNoCezih.title}</h3>
-          <p class="text-slate-600 text-sm">{m.problem.cloudNoCezih.desc}</p>
-        </Card>
-      </div>
-    </div>
-  </section>
-
   <!-- 4. Emotional Bridge -->
   <section class="py-12 lg:py-16 bg-gradient-to-br from-slate-900 to-primary-900">
     <div class="container-custom text-center max-w-3xl mx-auto">
@@ -221,6 +168,30 @@ const caseStudyBullets = [
           {m.bridge.deadlineLink}
         </a>
       </p>
+    </div>
+  </section>
+
+  <!-- 4c. Success story: first production migration, above the how-it-works steps -->
+  <section id="reference" class="py-16 lg:py-24 bg-slate-50">
+    <div class="container-custom max-w-5xl">
+      <div class="flex flex-col md:flex-row gap-8 items-start">
+        <div class="shrink-0 w-16 h-16 rounded-2xl bg-primary-600 flex items-center justify-center shadow-lg">
+          <svg class="w-9 h-9 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" /></svg>
+        </div>
+        <div class="flex-1">
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-4 leading-tight">{m.caseStudy.caseStudyTitle}</h2>
+          <p class="text-slate-700 leading-relaxed mb-6">{m.caseStudy.caseStudyIntro}</p>
+          <ul class="space-y-3 mb-6">
+            {caseStudyBullets.map((line) => (
+              <li class="flex gap-2.5 text-slate-700 text-sm leading-relaxed">
+                <svg class="w-5 h-5 text-primary-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                <span>{line}</span>
+              </li>
+            ))}
+          </ul>
+          <p class="text-slate-900 font-semibold leading-relaxed">{m.caseStudy.caseStudyClosing}</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -245,6 +216,76 @@ const caseStudyBullets = [
       </div>
     </div>
   </section>
+
+  <!-- 5a. Demo video: the software in practice, below the how-it-works steps -->
+  <section class="py-16 lg:py-24 bg-gradient-to-br from-slate-900 to-primary-900" id="demo-video">
+    <div class="container-custom">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">
+          {m.video.title}
+        </h2>
+        <p class="text-lg text-slate-300 max-w-3xl mx-auto">
+          {m.video.subtitle}
+        </p>
+      </div>
+      <div class="max-w-6xl mx-auto">
+        <div class="rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-white">
+          <video
+            data-demo-video
+            class="block w-full h-auto"
+            width="1600"
+            height="1000"
+            src="/video/hm-medical-e-nalaz.mp4"
+            poster="/video/hm-medical-e-nalaz-poster.png"
+            preload="none"
+            muted
+            loop
+            playsinline
+            controls
+            aria-label={m.video.ariaLabel}
+          />
+        </div>
+        <p class="mt-4 text-center text-sm text-slate-400">
+          {m.video.note}
+        </p>
+      </div>
+    </div>
+  </section>
+  <script is:inline>
+    (function () {
+      var v = document.querySelector('video[data-demo-video]');
+      if (!v || !('IntersectionObserver' in window)) return;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      // Runs the loop whenever the video is in view. Resumes it after the browser itself paused
+      // it (tab hidden); a pause made by the visitor is kept.
+      var byVisitor = false;
+      var byVisitorSoon = 0;
+      var inView = false;
+      function start() {
+        if (!inView || byVisitor || !v.paused || document.visibilityState === 'hidden') return;
+        var playing = v.play();
+        if (playing && playing.catch) playing.catch(function () {});
+      }
+      v.addEventListener('pause', function () {
+        byVisitor = !!(navigator.userActivation && navigator.userActivation.isActive);
+        clearTimeout(byVisitorSoon);
+        // No click or key just before the pause and the page still visible: assume the visitor,
+        // unless the page goes hidden right after (then the browser made that pause).
+        if (!byVisitor && document.visibilityState !== 'hidden') {
+          byVisitorSoon = setTimeout(function () { byVisitor = true; }, 300);
+        }
+      });
+      v.addEventListener('play', function () { byVisitor = false; clearTimeout(byVisitorSoon); });
+      document.addEventListener('visibilitychange', function () {
+        if (document.visibilityState === 'hidden') clearTimeout(byVisitorSoon);
+        start();
+      });
+      new IntersectionObserver(function (entries) {
+        inView = entries[0].isIntersecting;
+        start();
+      }, { rootMargin: '0px 0px 200px 0px' }).observe(v);
+    })();
+  </script>
 
   <!-- 5b. For staff and for the doctor -->
   <section class="py-16 lg:py-24 bg-white">
@@ -460,30 +501,6 @@ const caseStudyBullets = [
         <div>
           <div class="text-3xl sm:text-4xl font-bold text-white">{m.stats.deadline.value}</div>
           <div class="text-sm text-slate-400 mt-1">{m.stats.deadline.label}</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 9b. Success story: first production migration -->
-  <section id="reference" class="py-16 lg:py-24 bg-slate-50">
-    <div class="container-custom max-w-5xl">
-      <div class="flex flex-col md:flex-row gap-8 items-start">
-        <div class="shrink-0 w-16 h-16 rounded-2xl bg-primary-600 flex items-center justify-center shadow-lg">
-          <svg class="w-9 h-9 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" /></svg>
-        </div>
-        <div class="flex-1">
-          <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-4 leading-tight">{m.caseStudy.caseStudyTitle}</h2>
-          <p class="text-slate-700 leading-relaxed mb-6">{m.caseStudy.caseStudyIntro}</p>
-          <ul class="space-y-3 mb-6">
-            {caseStudyBullets.map((line) => (
-              <li class="flex gap-2.5 text-slate-700 text-sm leading-relaxed">
-                <svg class="w-5 h-5 text-primary-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-                <span>{line}</span>
-              </li>
-            ))}
-          </ul>
-          <p class="text-slate-900 font-semibold leading-relaxed">{m.caseStudy.caseStudyClosing}</p>
         </div>
       </div>
     </div>

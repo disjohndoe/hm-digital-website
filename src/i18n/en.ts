@@ -976,36 +976,17 @@ export const en = {
         'You can independently verify our status on the official CEZIH website.'
       ]
     },
-    problem: {
-      title: 'Three reasons your practice still isn\'t compliant',
-      subtitle: 'Usually the reason is technical or administrative - and it is solved in days, not months.',
-      deadline: {
-        title: 'Legal framework and timeline',
-        desc: 'The Law on Data and Information in Healthcare (NN 14/2019, Art. 28) obliges all healthcare providers to connect to CEZIH. The deadline for private practices was set by the Ministry of Health: 1 January 2027. After the deadline, fines for violations apply.'
-      },
-      legacy: {
-        title: 'Your current software works - but it works against you',
-        desc: 'Most certified systems tie you to a single computer in your office, and every update needs an IT person. You cannot check a patient record from home or from your phone between patients.'
-      },
-      cloudNoCezih: {
-        title: 'Cloud platforms without CEZIH certification',
-        desc: 'Some cloud platforms look modern but have no CEZIH certification. Without certification, no legally valid data exchange is possible through them - check the official list at cezih.hr.'
-      }
-    },
     bridge: {
       title: 'You didn\'t become a doctor to deal with IT problems.',
       desc: 'The final deadline to connect to CEZIH is 1 January 2027 (as announced by the Ministry of Health). We built a system that handles CEZIH in the background - while you do what you do best.',
       guideLink: 'Preparing for CEZIH? Read the guide: deadline extended to 1 January 2027 →',
       deadlineLink: 'New deadline confirmed? Check the facts on the CEZIH 1 January 2027 deadline →'
     },
-    disambiguation: {
-      title: 'CEZIH, ID card or insurance certificate - what is what?',
-      rows: [
-        { term: 'CEZIH', desc: 'The Central Health Information System of Croatia. Through it you issue e-Prescriptions and e-Referrals and receive e-Findings.' },
-        { term: 'ID card (iskaznica)', desc: 'The authorized health worker ID card: the electronic card a doctor uses to log into CEZIH. From 1 July 2026 login works with the new ID cards; old HZZO smart cards no longer work.' },
-        { term: 'Insurance certificate (potvrda)', desc: 'A document patients use to prove their insurance status - it has nothing to do with logging into CEZIH.' }
-      ],
-      caution: 'Doctors obtain the ID card personally through their chamber - software cannot replace it and we cannot obtain it for you. Everything else, we set up.'
+    video: {
+      title: 'See how our software works in practice',
+      subtitle: 'From finding a patient to an e-Finding sent to CEZIH: the whole process in a single interface.',
+      note: 'A recording of the real application, with fictional data for demonstration purposes. Turn the sound on with the speaker button on the video.',
+      ariaLabel: 'Video: sending an e-Finding to CEZIH from the patient record'
     },
     howItWorks: {
       title: 'How it works: from demo to your first e-Finding',
@@ -1018,7 +999,7 @@ export const en = {
     },
     audiences: {
       title: 'Who is HM Medical for?',
-      intro: 'For private practices and polyclinics in Croatia, from a solo practice to a team of 15 users.',
+      intro: 'For private practices and polyclinics in Croatia, from a solo practice to a team of 15 users and beyond.',
       staffTitle: 'For the staff who work in the system every day',
       staff: [
         'We set everything up for you, remotely and free of charge: system, user accounts, CEZIH integration. The practice keeps working without interruption.',
@@ -1187,17 +1168,7 @@ export const en = {
           { title: 'Staff training', desc: 'Video training for each user - recordings available for later review' },
           { title: 'CEZIH activation', desc: 'Remote installation of local agent, AKD card test, Certilia certificate setup for signing, VPN configuration - all the way to first successful finding' },
           { title: '30-day premium support', desc: 'Priority phone and email support for the first 30 days after launch. Support directly from our development engineers, by phone and email. We usually answer the phone right away and do our best to respond to urgent matters outside working hours as well.' }
-        ],
-        onSite: {
-          title: 'Want us to come in person?',
-          desc: 'If you want us to visit your practice, on-site implementation is available at a fee: travel costs and hourly rates by arrangement.',
-          zones: [
-            { name: 'Slavonia & surroundings', price: 'Custom quote' },
-            { name: 'Zagreb & central HR', price: 'Custom quote' },
-            { name: 'Dalmatia & Istria', price: 'Custom quote' }
-          ],
-          note: 'Custom quote - depending on location, practice size and scope of implementation. Includes travel costs, per diem and hands-on on-site implementation.'
-        }
+        ]
       }
     },
     cms: {
