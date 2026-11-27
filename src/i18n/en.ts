@@ -1000,16 +1000,19 @@ export const en = {
     audiences: {
       title: 'Who is HM Medical for?',
       intro: 'For private practices and polyclinics in Croatia, from a solo practice to a team of 15 users and beyond.',
-      staffTitle: 'For the staff who work in the system every day',
+      staffTitle: 'We set it up for you',
       staff: [
-        'We set everything up for you, remotely and free of charge: system, user accounts, CEZIH integration. The practice keeps working without interruption.',
-        'e-Findings in one interface, included in the price.'
+        'We set up the whole system remotely and free of charge: the program, user accounts and the CEZIH connection. Your practice keeps working in the meantime.',
+        'We train every user for their own job, and the training recordings stay available for later.',
+        'The e-Finding is included in the price, with no separate fee.',
+        'Your data is stored in the European Union (Nuremberg, Germany) with a daily backup.'
       ],
-      doctorTitle: 'For the doctor who signs',
+      doctorTitle: 'You do your job',
       doctor: [
-        'Certified manufacturer on the official CEZIH list (G500): verify us at cezih.hr.',
-        'Patient records from your phone between patients. Data in the European Union (Nuremberg, Germany), daily backup.',
-        'When CEZIH is unavailable, you keep documenting locally - nothing is lost. Undelivered documents stay clearly marked and can be sent with one click once the system is back online.'
+        'Patient records, appointments and documentation in one place, in a program that opens in a browser, on a computer or a phone.',
+        'The doctor logs in with their own ID card and writes, signs and sends the e-Finding to CEZIH from the same screen as the patient record. HM Medical is on the official CEZIH list.',
+        'If CEZIH is temporarily down, you keep documenting as usual. Undelivered documents stay clearly marked and are sent with one click once CEZIH is back.',
+        'Everyone has their own account with permissions for their role: doctor, nurse, reception.'
       ]
     },
     features: {
@@ -1031,8 +1034,8 @@ export const en = {
         desc: 'Generate CEZIH documents directly from the examination, without switching systems. The finding is ready in 30 seconds, and the e-Prescription arrives next year.'
       },
       smartCard: {
-        title: 'AKD card + Certilia signing',
-        desc: 'AKD card for CEZIH access; for signing choose the card with a reader or the Certilia mobile certificate. We handle the technical details.'
+        title: 'CEZIH login and signature',
+        desc: 'The ID card for CEZIH access; for signing choose the card with a reader or the Certilia mobile certificate. We handle the technical details.'
       },
       cloudAccess: {
         title: 'Access from any device',
@@ -1046,42 +1049,46 @@ export const en = {
     comparison: {
       title: 'CEZIH Software Comparison - Cloud vs Desktop',
       headers: {
-        feature: 'Feature',
-        legacy: 'Desktop systems',
+        feature: 'What matters to a practice',
+        legacy: 'Software on a computer',
         cloudAlt: 'Cloud without CEZIH',
-        hmDigital: 'HM Digital'
+        hmDigital: 'HM Medical'
       },
       rows: {
-        cloudAccess: 'Cloud access',
-        modernUx: 'Modern UX',
-        cezihG500: 'CEZIH certification',
-        dental: 'Specialty adaptation',
-        smartCard: 'AKD + Certilia',
-        noContract: 'No long-term contract'
+        where: 'Where you work',
+        install: 'Installation and maintenance',
+        cezih: 'e-Finding in CEZIH',
+        login: 'CEZIH login and signature',
+        specialty: 'Work in your specialty',
+        data: 'Data storage and backup',
+        contract: 'Getting started and contract'
       },
       legacy: {
-        cloudAccess: false,
-        modernUx: false,
-        cezihG500: true,
-        dental: true,
-        smartCard: true,
-        noContract: false
+        where: 'On a computer in the practice',
+        install: 'The program is installed and updated in the practice',
+        cezih: 'Only if the vendor is on the official CEZIH list',
+        login: 'With the ID card, if the system is on the list',
+        specialty: 'Depends on the vendor',
+        data: 'Usually on the computer in the practice',
+        contract: 'Depends on the vendor'
       },
       cloudAlt: {
-        cloudAccess: true,
-        modernUx: true,
-        cezihG500: false,
-        dental: false,
-        smartCard: false,
-        noContract: true
+        where: 'In a browser, from any device',
+        install: 'No installation',
+        cezih: 'No direct link to CEZIH',
+        login: 'Not applicable',
+        specialty: 'Depends on the tool',
+        data: 'In the cloud, depending on the tool',
+        contract: 'Depends on the tool'
       },
       hmDigital: {
-        cloudAccess: true,
-        modernUx: true,
-        cezihG500: true,
-        dental: true,
-        smartCard: true,
-        noContract: true
+        where: 'In a browser, from any device',
+        install: 'No installation, we maintain everything',
+        cezih: 'Straight from the patient record; on the official CEZIH list',
+        login: 'With the ID card to log in; signed with the card in a reader or the Certilia mobile certificate',
+        specialty: 'You keep how you write your documentation and attach finished documents to the record',
+        data: 'In the European Union (Nuremberg, Germany), daily backup',
+        contract: 'Remote setup free of charge, 14 days free, no long-term contract'
       }
     },
     pricing: {
@@ -1121,7 +1128,7 @@ export const en = {
           'Medical records',
           'CEZIH integration',
           'e-Findings',
-          'AKD + Certilia support',
+          'CEZIH login and signature',
           'Onboarding included',
           'Cloud access',
           'Email support'
@@ -1186,13 +1193,12 @@ export const en = {
       deadline: { value: '1 Jan 2027', label: 'deadline to connect to CEZIH' }
     },
     caseStudy: {
-      caseStudyTitle: 'A practice in Zagreb: 18 years of history moved to the cloud, without a single on-site visit',
-      caseStudyIntro: 'A private practice in Zagreb switched to HM Medical from a legacy system holding more than 2,400 patients and 2,500 records, with history going back to 2008.',
-      caseStudyBullet1: 'We analysed the export from the old system and ran a test migration first, which the practice reviewed and approved',
-      caseStudyBullet2: 'The entire archive was then imported in a single day, without interrupting daily work',
-      caseStudyBullet3: 'The system was set up remotely: the practice lost no working hours to installation, and we never travelled on site',
-      caseStudyBullet4: 'Today the practice runs patients, documents and visits in HM Medical every day',
-      caseStudyBullet5: 'When they reported an issue with editing foreign patients data, we fixed it remotely and shipped the fix without a visit',
+      caseStudyTitle: 'Switching to HM Medical without downtime: the experience of a practice in Zagreb',
+      caseStudyIntro: 'Before switching, doctors usually worry about two things: whether data will be lost and whether the practice will have to pause. This is how it went for a practice whose old system held more than 2,400 patients and 2,500 records, with history going back to 2008.',
+      caseStudyBullet1: 'Nothing was lost: 18 years of history moved to the new system in a single day.',
+      caseStudyBullet2: 'Nothing was transferred without a check: first a test migration, which the practice reviewed and approved.',
+      caseStudyBullet3: 'The practice did not stop: not a single working hour was lost to installation.',
+      caseStudyBullet4: 'Today the practice runs patients, documents and visits in HM Medical every day.',
       caseStudyClosing: 'We can perform the same migration for your practice: analysis of your old system, a test transfer, your review, and only then the production import.'
     },
     faq: {

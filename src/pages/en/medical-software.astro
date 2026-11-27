@@ -12,8 +12,7 @@ const caseStudyBullets = [
   m.caseStudy.caseStudyBullet1,
   m.caseStudy.caseStudyBullet2,
   m.caseStudy.caseStudyBullet3,
-  m.caseStudy.caseStudyBullet4,
-  m.caseStudy.caseStudyBullet5
+  m.caseStudy.caseStudyBullet4
 ];
 ---
 
@@ -406,9 +405,9 @@ const caseStudyBullets = [
           {m.comparison.title}
         </h2>
       </div>
-      <div class="max-w-4xl mx-auto overflow-x-auto">
-        <table class="w-full text-left border-collapse">
-          <thead>
+      <div class="max-w-4xl mx-auto lg:overflow-x-auto">
+        <table class="block w-full text-left border-collapse lg:table">
+          <thead class="hidden lg:table-header-group">
             <tr class="border-b-2 border-slate-200">
               <th class="py-4 px-4 text-sm font-semibold text-slate-500">{m.comparison.headers.feature}</th>
               <th class="py-4 px-4 text-sm font-semibold text-slate-500 text-center">{m.comparison.headers.legacy}</th>
@@ -416,42 +415,18 @@ const caseStudyBullets = [
               <th class="py-4 px-4 text-sm font-semibold text-primary-600 text-center">{m.comparison.headers.hmDigital}</th>
             </tr>
           </thead>
-          <tbody>
+          <tbody class="block lg:table-row-group">
             {Object.entries(m.comparison.rows).map(([key, label]) => (
-              <tr class="border-b border-slate-100">
-                <td class="py-3 px-4 text-sm text-slate-700 font-medium">{label}</td>
-                <td class="py-3 px-4 text-center">
-                  {typeof m.comparison.legacy[key] === 'boolean' ? (
-                    m.comparison.legacy[key] ? (
-                      <svg class="w-5 h-5 text-green-500 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
-                    ) : (
-                      <svg class="w-5 h-5 text-red-400 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
-                    )
-                  ) : (
-                    <span class="text-sm text-slate-600">{m.comparison.legacy[key]}</span>
-                  )}
+              <tr class="block border-b border-slate-100 py-4 lg:table-row lg:py-0">
+                <td class="block pb-2 text-base font-semibold text-slate-900 lg:table-cell lg:py-3 lg:px-4 lg:text-sm lg:font-medium lg:text-slate-700">{label}</td>
+                <td class="block py-1.5 text-sm text-slate-600 before:content-[attr(data-naslov)] before:font-semibold before:text-slate-900 lg:table-cell lg:py-3 lg:px-4 lg:text-center lg:before:content-none" data-naslov={m.comparison.headers.legacy + ': '}>
+                  {m.comparison.legacy[key]}
                 </td>
-                <td class="py-3 px-4 text-center">
-                  {typeof m.comparison.cloudAlt[key] === 'boolean' ? (
-                    m.comparison.cloudAlt[key] ? (
-                      <svg class="w-5 h-5 text-green-500 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
-                    ) : (
-                      <svg class="w-5 h-5 text-red-400 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
-                    )
-                  ) : (
-                    <span class="text-sm text-slate-600">{m.comparison.cloudAlt[key]}</span>
-                  )}
+                <td class="block py-1.5 text-sm text-slate-600 before:content-[attr(data-naslov)] before:font-semibold before:text-slate-900 lg:table-cell lg:py-3 lg:px-4 lg:text-center lg:before:content-none" data-naslov={m.comparison.headers.cloudAlt + ': '}>
+                  {m.comparison.cloudAlt[key]}
                 </td>
-                <td class="py-3 px-4 text-center bg-primary-50/50">
-                  {typeof m.comparison.hmDigital[key] === 'boolean' ? (
-                    m.comparison.hmDigital[key] ? (
-                      <svg class="w-5 h-5 text-primary-600 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
-                    ) : (
-                      <svg class="w-5 h-5 text-red-400 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
-                    )
-                  ) : (
-                    <span class="text-sm font-semibold text-primary-600">{m.comparison.hmDigital[key]}</span>
-                  )}
+                <td class="block -mx-3 rounded-lg bg-primary-50/50 px-3 py-1.5 text-sm font-semibold text-primary-600 before:content-[attr(data-naslov)] before:font-semibold before:text-slate-900 lg:table-cell lg:mx-0 lg:rounded-none lg:py-3 lg:px-4 lg:text-center lg:before:content-none" data-naslov={m.comparison.headers.hmDigital + ': '}>
+                  {m.comparison.hmDigital[key]}
                 </td>
               </tr>
             ))}

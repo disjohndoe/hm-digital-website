@@ -1000,16 +1000,19 @@ export const hr = {
     audiences: {
       title: 'Za koga je HM Medical?',
       intro: 'Za privatne ordinacije i poliklinike u Hrvatskoj, od solo prakse do tima od 15 korisnika i više.',
-      staffTitle: 'Za osoblje koje svaki dan radi u programu',
+      staffTitle: 'Mi napravimo umjesto vas',
       staff: [
-        'Postavimo sve umjesto vas, daljinski i besplatno: sustav, korisničke račune, CEZIH integraciju. Ordinacija radi bez prekida.',
-        'e-Nalaz u jednom sučelju, uključen u cijenu.'
+        'Cijeli sustav postavimo daljinski i besplatno: program, korisničke račune i vezu s CEZIH-om. Ordinacija za to vrijeme radi normalno.',
+        'Uputimo svakog korisnika u njegov posao, a snimke obuke ostaju za ponovni pregled.',
+        'e-Nalaz je uključen u cijenu, bez posebne naknade.',
+        'Podatke čuvamo u Europskoj uniji (Nürnberg, Njemačka) i svaki dan radimo sigurnosnu kopiju.'
       ],
-      doctorTitle: 'Za liječnika koji potpisuje',
+      doctorTitle: 'Vi radite svoj posao',
       doctor: [
-        'Certificirani proizvođač na službenom CEZIH popisu (G500): provjerite nas na cezih.hr.',
-        'Kartoni s mobitela između pacijenata. Podaci u Europskoj uniji (Nürnberg, Njemačka), dnevna sigurnosna kopija.',
-        'Kad CEZIH bude nedostupan, dokumentirate lokalno - ništa se ne gubi. Nedostavljeni dokumenti ostaju vidljivo označeni i šalju se jednim klikom čim se sustav vrati.'
+        'Kartoni, termini i dokumentacija na jednom mjestu, u programu koji se otvara u pregledniku, s računala ili mobitela.',
+        'Liječnik se prijavljuje vlastitom iskaznicom i e-Nalaz piše, potpisuje i šalje u CEZIH iz istog ekrana na kojem vodi karton. HM Medical je na službenom CEZIH popisu.',
+        'Ako CEZIH privremeno ne radi, dokumentirate kao i obično. Nedostavljeni dokumenti ostaju vidljivo označeni i pošalju se jednim klikom kad CEZIH ponovno proradi.',
+        'Svatko ima svoj račun i prava po svojoj ulozi: liječnik, medicinska sestra, recepcija.'
       ]
     },
     features: {
@@ -1031,8 +1034,8 @@ export const hr = {
         desc: 'CEZIH dokumente generirate izravno iz pregleda, bez prebacivanja na drugi sustav. Nalaz je gotov za 30 sekundi, a e-Recept stiže sljedeće godine.'
       },
       smartCard: {
-        title: 'AKD kartica + Certilia potpisivanje',
-        desc: 'AKD kartica za pristup CEZIH-u; za potpisivanje birate karticu s čitačem ili Certilia mobilni certifikat. Tehničke detalje rješavamo mi.'
+        title: 'Prijava i potpis za CEZIH',
+        desc: 'Iskaznica za pristup CEZIH-u; za potpisivanje birate karticu s čitačem ili Certilia mobilni certifikat. Tehničke detalje rješavamo mi.'
       },
       cloudAccess: {
         title: 'Radite odakle god trebate',
@@ -1044,44 +1047,48 @@ export const hr = {
       }
     },
     comparison: {
-      title: 'Kako se HM Digital uspoređuje s alternativama',
+      title: 'Usporedba: program na računalu, cloud bez CEZIH-a i HM Medical',
       headers: {
-        feature: 'Funkcionalnost',
-        legacy: 'Desktop sustavi',
+        feature: 'Što je važno ordinaciji',
+        legacy: 'Program na računalu',
         cloudAlt: 'Cloud bez CEZIH-a',
-        hmDigital: 'HM Digital'
+        hmDigital: 'HM Medical'
       },
       rows: {
-        cloudAccess: 'Cloud pristup',
-        modernUx: 'Moderni UX',
-        cezihG500: 'CEZIH certifikacija',
-        dental: 'Prilagodba specijalizaciji',
-        smartCard: 'AKD + Certilia',
-        noContract: 'Bez dugoročnog ugovora'
+        where: 'Gdje radite',
+        install: 'Instalacija i održavanje',
+        cezih: 'e-Nalaz u CEZIH-u',
+        login: 'Prijava i potpis za CEZIH',
+        specialty: 'Rad po vašoj specijalnosti',
+        data: 'Čuvanje podataka i sigurnosna kopija',
+        contract: 'Početak i ugovor'
       },
       legacy: {
-        cloudAccess: false,
-        modernUx: false,
-        cezihG500: true,
-        dental: true,
-        smartCard: true,
-        noContract: false
+        where: 'Na računalu u ordinaciji',
+        install: 'Program se instalira i ažurira u ordinaciji',
+        cezih: 'Samo ako je proizvođač na službenom CEZIH popisu',
+        login: 'Iskaznicom, ako je sustav na popisu',
+        specialty: 'Ovisi o proizvođaču',
+        data: 'U pravilu na računalu u ordinaciji',
+        contract: 'Ovisi o proizvođaču'
       },
       cloudAlt: {
-        cloudAccess: true,
-        modernUx: true,
-        cezihG500: false,
-        dental: false,
-        smartCard: false,
-        noContract: true
+        where: 'U pregledniku, s bilo kojeg uređaja',
+        install: 'Nema instalacije',
+        cezih: 'Nema izravne veze s CEZIH-om',
+        login: 'Ne odnosi se',
+        specialty: 'Ovisi o alatu',
+        data: 'U cloudu, ovisno o alatu',
+        contract: 'Ovisi o alatu'
       },
       hmDigital: {
-        cloudAccess: true,
-        modernUx: true,
-        cezihG500: true,
-        dental: true,
-        smartCard: true,
-        noContract: true
+        where: 'U pregledniku, s bilo kojeg uređaja',
+        install: 'Nema instalacije, sve održavamo mi',
+        cezih: 'Izravno iz kartona pacijenta; na službenom CEZIH popisu',
+        login: 'Iskaznicom za pristup; za potpis kartica u čitaču ili Certilia mobilni certifikat',
+        specialty: 'Zadržavate svoj način izrade dokumentacije, a gotove dokumente prikačite uz karton',
+        data: 'U Europskoj uniji (Nürnberg, Njemačka), dnevna sigurnosna kopija',
+        contract: 'Postavljanje besplatno i daljinski, 14 dana besplatno, bez dugoročnog ugovora'
       }
     },
     pricing: {
@@ -1107,7 +1114,7 @@ export const hr = {
           'Medicinski karton',
           'CEZIH integracija',
           'e-Nalaz',
-          'AKD + Certilia podrška',
+          'Prijava i potpis za CEZIH',
           'Onboarding uključen',
           'Cloud pristup',
           'Email podrška'
@@ -1172,13 +1179,12 @@ export const hr = {
       deadline: { value: '1.1.2027.', label: 'rok za povezivanje na CEZIH' }
     },
     caseStudy: {
-      caseStudyTitle: 'Ordinacija iz Zagreba: 18 godina povijesti preseljeno u cloud, bez ijednog dolaska u ordinaciju',
-      caseStudyIntro: 'Privatna ordinacija iz Zagreba prešla je na HM Medical iz starog sustava u kojem je bilo više od 2.400 pacijenata i 2.500 nalaza, s poviješću od 2008. godine.',
-      caseStudyBullet1: 'Analizirali smo izvoz iz starog sustava i prvo izveli testnu migraciju koju je ordinacija pregledala i potvrdila',
-      caseStudyBullet2: 'Cijeli arhiv potom je uvezen u novi sustav u jednom danu, bez prekida svakodnevnog rada',
-      caseStudyBullet3: 'Sustav je postavljen daljinski: ordinacija nije izgubila niti jedan radni sat zbog instalacije, a mi nismo nijednom došli na lice mjesta',
-      caseStudyBullet4: 'Danas ordinacija svakodnevno vodi pacijente, dokumente i posjete u HM Medicalu',
-      caseStudyBullet5: 'Kad su prijavili problem s uređivanjem podataka pacijenata stranaca, riješili smo ga daljinski i izdali ispravak bez dolaska',
+      caseStudyTitle: 'Prelazak na HM Medical bez prekida rada: iskustvo jedne zagrebačke ordinacije',
+      caseStudyIntro: 'Prije prelaska liječnike obično brine dvije stvari: hoće li podaci biti izgubljeni i hoće li ordinacija morati stajati. Ovako je to prošlo u ordinaciji koja je u starom sustavu imala više od 2.400 pacijenata i 2.500 nalaza, s poviješću od 2008. godine.',
+      caseStudyBullet1: 'Ništa nije izgubljeno: 18 godina povijesti prešlo je u novi sustav u jednom danu.',
+      caseStudyBullet2: 'Ništa nije prebačeno bez provjere: prvo testni prijenos, koji je ordinacija pregledala i potvrdila.',
+      caseStudyBullet3: 'Ordinacija nije stajala: nije izgubljen nijedan radni sat zbog instalacije.',
+      caseStudyBullet4: 'Danas ordinacija u HM Medicalu svakodnevno vodi pacijente, dokumente i posjete.',
       caseStudyClosing: 'Istu migraciju možemo izvesti i za vašu ordinaciju: analiza starog sustava, testni prijenos, vaša provjera, tek onda produkcijski prijenos.'
     },
     faq: {
