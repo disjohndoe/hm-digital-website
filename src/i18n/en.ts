@@ -1094,7 +1094,7 @@ export const en = {
     pricing: {
       title: 'Plans tailored to your practice - no hidden costs',
       subtitle: 'Start with 14 days free. Remote implementation is free and included in the price. No long-term contracts.',
-      cautionNote: 'The only thing you must arrange yourself: your own authorized health worker ID card for CEZIH login. We guide you through everything else.',
+      cautionNote: 'The practice provides the institution code, the ID cards, the card reader and computer access; we guide you through everything else.',
       residencyNote: 'Data is stored on servers in the European Union (Nuremberg, Germany), with a daily backup.',
       perMonth: '/mo',
       features: 'Included',
@@ -1287,7 +1287,7 @@ export const en = {
         },
         {
           q: 'Do we have to set anything up ourselves?',
-          a: 'No. We set up the system remotely and free of charge: data migration, staff training and CEZIH activation included. On your side there are only the institution code, the ID cards, a card reader, computer access and a few details; the exact list is with the question about what to prepare before getting started.'
+          a: 'No. We set up the system remotely and free of charge, train your staff and activate CEZIH. Data migration from your existing system is charged according to the offer. On your side there are only the institution code, the ID cards, a card reader, computer access and a few details; the exact list is with the question about what to prepare before getting started.'
         }
       ]
     },

@@ -1094,7 +1094,7 @@ export const hr = {
     pricing: {
       title: 'Paketi prilagođeni ordinaciji - bez skrivenih troškova',
       subtitle: 'Počnite s 14 dana besplatno. Daljinska implementacija je besplatna i uključena u cijenu. Bez dugoročnih ugovora.',
-      cautionNote: 'Jedina stvar koju morate osigurati sami: vlastita iskaznica ovlaštenog zdravstvenog radnika za prijavu u CEZIH. Mi vodimo kroz ostalo.',
+      cautionNote: 'Šifru ustanove, iskaznice, čitač i pristup računalu osigurava ordinacija, a kroz sve ostalo vodimo Vas mi.',
       residencyNote: 'Podaci se čuvaju na poslužiteljima u Europskoj uniji (Nürnberg, Njemačka), uz dnevnu sigurnosnu kopiju.',
       perMonth: '/mj',
       features: 'Uključeno',
@@ -1273,7 +1273,7 @@ export const hr = {
         },
         {
           q: 'Morate li nešto sami postaviti?',
-          a: 'Ne. Mi daljinski i besplatno postavljamo sustav, migriramo podatke, obučimo osoblje i aktiviramo CEZIH. Od Vas trebaju samo šifra ustanove, iskaznice, čitač, pristup računalu i nekoliko podataka; točan popis je uz pitanje što trebate pripremiti za početak.'
+          a: 'Ne. Mi daljinski i besplatno postavljamo sustav, obučimo osoblje i aktiviramo CEZIH. Prijenos podataka iz starog sustava naplaćuje se prema ponudi. Od Vas trebaju samo šifra ustanove, iskaznice, čitač, pristup računalu i nekoliko podataka; točan popis je uz pitanje što trebate pripremiti za početak.'
         }
       ]
     },
