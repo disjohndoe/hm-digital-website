@@ -43,7 +43,7 @@ const version = '2026-04-24';
             <li>Vlasnik: Hrvoje Matošević</li>
             <li>Sjedište: Mašić 58, 35428 Dragalić, Republika Hrvatska</li>
             <li>OIB: 15881939647</li>
-            <li>MBS: 99053861</li>
+            <li>Matični broj obrta: 99053861</li>
             <li>Kontakt za pitanja privatnosti i ostvarivanje prava: <a href="mailto:medical@hmdigital.hr" class="text-primary-600 hover:underline">medical@hmdigital.hr</a></li>
             <li>Telefon: 097/7120-800</li>
           </ul>
@@ -206,6 +206,17 @@ const version = '2026-04-24';
                   <td class="p-3 align-top">Distribucija lokalnog agenta (instalacijska datoteka i digitalni potpis ažuriranja). Ne prenose se zdravstveni podaci.</td>
                   <td class="p-3 align-top">SAD - prijenos na temelju EU-US Data Privacy Framework i Standardnih ugovornih klauzula (SCC)</td>
                 </tr>
+                <tr class="border-b border-slate-100">
+                  <td class="p-3 align-top"><strong>SMTP2GO</strong></td>
+                  <td class="p-3 align-top">Slanje e-pošte iz aplikacije (aktivacija računa, ponovno postavljanje lozinke). Ne prenose se zdravstveni podaci.</td>
+                  <td class="p-3 align-top">SAD - prijenos na temelju Standardnih ugovornih klauzula (SCC)</td>
+
+                </tr>
+                <tr class="border-b border-slate-100">
+                  <td class="p-3 align-top"><strong>Google LLC (YouTube)</strong></td>
+                  <td class="p-3 align-top">Ugrađeni video na stranici Upute. Ne prenose se zdravstveni podaci.</td>
+                  <td class="p-3 align-top">SAD - prijenos na temelju EU-US Data Privacy Framework</td>
+                </tr>
                 <tr>
                   <td class="p-3 align-top"><strong>Pružatelj platnih / fakturnih usluga</strong> (prema potrebi)</td>
                   <td class="p-3 align-top">Naplata pretplate, izdavanje računa</td>
@@ -237,6 +248,9 @@ const version = '2026-04-24';
               (EU) 2023/1795) i/ili <strong>Standardnim ugovornim klauzulama</strong> (SCC).
             </li>
             <li>
+              <strong>SMTP2GO (SAD)</strong> - koristi se za slanje e-pošte iz aplikacije (aktivacija računa, ponovno postavljanje lozinke). Prenose se e-mail adresa i ime korisnika. <em>Zdravstveni podaci se ne prenose u SAD.</em> Prijenos se temelji na <strong>Standardnim ugovornim klauzulama</strong> (SCC).
+            </li>
+            <li>
               Ako Korisnik u budućnosti samostalno odabere integracije trećih strana koje bi mogle prenositi
               podatke izvan EU/EGP-a (npr. marketinške, SMS ili WhatsApp integracije), takve integracije
               aktiviraju se uz izričitu suglasnost Korisnika i pripadajuće ugovorne mehanizme.
@@ -258,8 +272,8 @@ const version = '2026-04-24';
               <tbody>
                 <tr class="border-b border-slate-100">
                   <td class="p-3 align-top">Zdravstvena dokumentacija pacijenata (nalazi, bilješke, dijagnoze)</td>
-                  <td class="p-3 align-top"><strong>najmanje 10 godina</strong> od zadnjeg upisa, u skladu sa zakonskom obvezom Korisnika (odredbe za određene kategorije mogu zahtijevati duže razdoblje)</td>
-                  <td class="p-3 align-top">Zakon o zdravstvenoj zaštiti; ZPIZ; sektorski propisi po djelatnostima</td>
+                  <td class="p-3 align-top">Tijekom trajanja ugovora. Nakon raskida: razdoblje izvoza iz čl. 13.4. Uvjeta korištenja, zatim brisanje; arhiva samo na pisani zahtjev Korisnika i uz naknadu.</td>
+                  <td class="p-3 align-top">Izvršenje ugovora; obveza čuvanja po propisima je na Korisniku</td>
                 </tr>
                 <tr class="border-b border-slate-100">
                   <td class="p-3 align-top">Računi, predračuni, fiskalni zapisi</td>
@@ -273,12 +287,12 @@ const version = '2026-04-24';
                 </tr>
                 <tr class="border-b border-slate-100">
                   <td class="p-3 align-top">Podaci o Korisniku i Krajnjim korisnicima (računi za prijavu)</td>
-                  <td class="p-3 align-top">Do raskida ugovora + 30 dana razdoblje izvoza, zatim brisanje osim onoga što se čuva po drugim osnovama (računi, audit log, zakonska retencija zdravstvene dokumentacije)</td>
+                  <td class="p-3 align-top">Do raskida ugovora + 30 dana razdoblje izvoza, zatim brisanje osim onoga što Pružatelj mora čuvati po zakonu (računi, revizijski zapisi)</td>
                   <td class="p-3 align-top">Izvršenje ugovora; zakonska obveza</td>
                 </tr>
                 <tr class="border-b border-slate-100">
                   <td class="p-3 align-top">Sigurnosne kopije (backup)</td>
-                  <td class="p-3 align-top">Rotacija prema politici sigurnosnih kopija; starija izdanja se brišu po redoslijedu starosti; cjelokupni skup enkriptiran GPG AES256</td>
+                  <td class="p-3 align-top">Brišu se najkasnije u okviru redovite rotacije kopija; kopije su enkriptirane GPG AES256</td>
                   <td class="p-3 align-top">Legitimni interes sigurnosti i kontinuiteta</td>
                 </tr>
                 <tr>
@@ -290,9 +304,7 @@ const version = '2026-04-24';
             </table>
           </div>
           <p class="mt-3">
-            Nakon isteka razdoblja zadržavanja podaci se brišu ili anonimiziraju. Ako isti podatak ima više
-            osnova zadržavanja (npr. zdravstvena dokumentacija i računi), primjenjuje se najduži zakonom
-            propisani rok.
+            Nakon isteka razdoblja zadržavanja podaci se brišu ili anonimiziraju. Podaci obrisani iz Usluge brišu se i iz sigurnosnih kopija najkasnije u okviru rotacije kopija.
           </p>
         </section>
 
@@ -398,10 +410,8 @@ const version = '2026-04-24';
           <h2 class="text-xl font-bold text-slate-900 mb-3">12. Automatizirano donošenje odluka i profiliranje</h2>
           <p>
             HM Digital <strong>ne donosi</strong> odluke koje proizvode pravne učinke prema ispitanicima ili
-            na njih značajno utječu isključivo temeljem automatizirane obrade (čl. 22. GDPR-a). Usluga
-            može prikazivati preporuke, upozorenja i provjere (npr. interakcije lijekova, upozorenja na
-            alergije) koje predstavljaju pomoć zdravstvenom radniku, ali konačnu odluku u svakom pojedinom
-            slučaju donosi ovlašteni zdravstveni radnik.
+            na njih značajno utječu isključivo temeljem automatizirane obrade (čl. 22. GDPR-a). Usluga ne donosi medicinske preporuke ni odluke; konačnu odluku u svakom pojedinom
+            slučaju donosi ovlašteni zdravstveni radnik Korisnika.
           </p>
         </section>
 
