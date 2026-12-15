@@ -1101,6 +1101,8 @@ export const hr = {
       recommended: 'Preporučeno',
       onboardingLabel: 'Onboarding',
       onboardingDetails: 'Što dobivam?',
+      termsNote: 'Paketi, ograničenja i podrška uređeni su',
+      termsLink: 'Uvjetima korištenja',
       solo: {
         name: 'Solo',
         price: 'Na upit',
@@ -1127,7 +1129,7 @@ export const hr = {
         users: '3-5 korisnika',
         highlighted: true,
         cta: 'Započnite odmah',
-        ctaHint: 'Odgovaramo unutar 24h',
+        ctaHint: 'Odgovaramo u pravilu unutar radnog dana',
         featureList: [
           'Sve iz Solo paketa',
           'Višekorisničko upravljanje',
@@ -1146,11 +1148,10 @@ export const hr = {
         featureList: [
           'Sve iz Poliklinika paketa',
           'Dedicirani account manager',
-          'API pristup',
-          'Custom integracije',
-          'SLA garancija 99.9%*'
+          'Integracije po dogovoru',
+          'Prednost pri rješavanju prekida'
         ],
-        slaNote: '* SLA ovisi o dostupnosti CEZIH sustava'
+        slaNote: 'Dostupnost i podrška uređeni su Uvjetima korištenja.'
       },
       onboardingPackage: {
         title: 'Profesionalna implementacija - ključ u ruke',
@@ -1159,7 +1160,7 @@ export const hr = {
         items: [
           { title: 'Postavljanje sustava', desc: 'Konfiguracija ordinacije, korisničkih računa, radnih tokova i šifrarnika - sve kroz video poziv i remote pristup' },
           { title: 'Obuka osoblja', desc: 'Video obuka za svakog korisnika - snimke dostupne za kasniji pregled' },
-          { title: 'CEZIH aktivacija', desc: 'Remote instalacija local agenta, AKD kartica test, postavljanje Certilia certifikata za potpisivanje, VPN konfiguracija - sve do prvog uspješnog nalaza' },
+          { title: 'CEZIH aktivacija', desc: 'Remote instalacija local agenta, AKD kartica test, postavljanje Certilia certifikata za potpisivanje, VPN konfiguracija - sve do prvog uspješnog nalaza, uz iskaznice i pristup računalu koje osigurava ordinacija' },
           { title: '30 dana premium podrška', desc: 'Prioritetna podrška telefonom i emailom prvih 30 dana nakon pokretanja. Podrška izravno od razvojnih inženjera, telefonom i emailom. Na telefon se u pravilu javljamo odmah, a hitnim situacijama nastojimo odgovoriti i izvan radnog vremena.' }
         ]
       }

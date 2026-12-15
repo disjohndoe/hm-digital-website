@@ -1115,6 +1115,8 @@ export const en = {
           'Cloud access'
         ]
       },
+      termsNote: 'Plans, limits and support are governed by the',
+      termsLink: 'Terms of Use',
       solo: {
         name: 'Solo',
         price: 'On request',
@@ -1141,7 +1143,7 @@ export const en = {
         users: '3-5 users',
         highlighted: true,
         cta: 'Get started',
-        ctaHint: 'We respond within 24h',
+        ctaHint: 'We usually reply within one business day',
         featureList: [
           'Everything in Solo',
           'Multi-user management',
@@ -1160,11 +1162,10 @@ export const en = {
         featureList: [
           'Everything in Polyclinic',
           'Dedicated account manager',
-          'API access',
-          'Custom integrations',
-          'SLA guarantee 99.9%*'
+          'Integrations by agreement',
+          'Priority incident handling'
         ],
-        slaNote: '* SLA depends on CEZIH system availability'
+        slaNote: 'Availability and support are governed by the Terms of Use.'
       },
       onboardingPackage: {
         title: 'Professional onboarding - turnkey setup',
@@ -1173,7 +1174,7 @@ export const en = {
         items: [
           { title: 'System setup', desc: 'Configuration of practice, user accounts, workflows and code lists - all via video call and remote access' },
           { title: 'Staff training', desc: 'Video training for each user - recordings available for later review' },
-          { title: 'CEZIH activation', desc: 'Remote installation of local agent, AKD card test, Certilia certificate setup for signing, VPN configuration - all the way to first successful finding' },
+          { title: 'CEZIH activation', desc: 'Remote installation of local agent, AKD card test, Certilia certificate setup for signing, VPN configuration - all the way to first successful finding, provided the practice supplies the smart cards and computer access' },
           { title: '30-day premium support', desc: 'Priority phone and email support for the first 30 days after launch. Support directly from our development engineers, by phone and email. We usually answer the phone right away and do our best to respond to urgent matters outside working hours as well.' }
         ]
       }
