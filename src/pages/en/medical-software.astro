@@ -56,7 +56,7 @@ const caseStudyBullets = [
         "name": item.q,
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": item.a
+          "text": [item.a, ...('aSteps' in item ? item.aSteps : []), ...('aEnd' in item ? [item.aEnd] : [])].join(' ')
         }
       }))
     })} />
@@ -500,6 +500,14 @@ const caseStudyBullets = [
             </summary>
             <div class="px-4 sm:px-5 pb-4 sm:pb-5 text-slate-600 text-sm leading-relaxed">
               {item.a}
+              {'aSteps' in item && (
+                <ol class="list-decimal pl-5 space-y-2 mt-2">
+                  {item.aSteps.map((step: string) => (
+                    <li>{step}</li>
+                  ))}
+                </ol>
+              )}
+              {'aEnd' in item && <p class="mt-2">{item.aEnd}</p>}
             </div>
           </details>
         ))}

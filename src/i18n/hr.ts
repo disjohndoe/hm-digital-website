@@ -1221,7 +1221,15 @@ export const hr = {
         },
         {
           q: 'Što trebam pripremiti za početak?',
-          a: 'Četiri stvari: šifru ustanove (od HZZO-a), šifru zdravstvenog djelatnika (7 znamenki od HZJZ-a), MBO liječnika (9 znamenki) i AKD karticu s USB čitačem. Za potpisivanje koristite istu karticu ili Certilia. Kroz cijelu aktivaciju vodimo vas mi.'
+          a: 'Pet stvari s Vaše strane. S prve dvije krenite odmah, jer se iskaznica preuzima najranije 10 dana nakon zahtjeva:',
+          aSteps: [
+    'Šifra ustanove. Ako je već imate, pošaljite nam je. Ako je nemate, traži se od HZZO-a obrascem "Dodjela šifre neugovorni", ovjerenim potpisom ili pečatom, uz rješenje Ministarstva zdravstva.',
+    'Iskaznica ovlaštenog zdravstvenog radnika. Za svakog liječnika koji potpisuje nalaze, aktivirana. Ako je liječnik nema, sam podnosi zahtjev HZZO-u i osobno je preuzima u područnom uredu.',
+    'Čitač i računalo. USB čitač pametnih kartica (bilo koji s oznakom CCID / ISO 7816, oko 15 EUR) i računalo s Windowsom 10 ili 11, po jedan čitač za svako računalo s kojeg se šalju nalazi.',
+    'Pristup računalu za daljinsku postavu. TeamViewer (samo za vrijeme postave) i administratorska prava, jer se VPN prema CEZIH-u i softver za čitanje iskaznice instaliraju za cijelo računalo. Ako računala održava netko drugi, pošaljite nam njegov kontakt.',
+    'Podaci za korisničke račune. Za svakog liječnika ime i prezime, titulu i specijalnost, e-mail adresu i HZJZ broj, te naziv, adresu i OIB ustanove i djelatnosti za koje šaljete nalaze.'
+          ],
+          aEnd: 'Sve ostalo postavljamo mi, uglavnom daljinski: softver za kartice, VPN, korisničke račune, povezivanje iskaznica i prvi probni nalaz. Do šifre i iskaznica program se već može koristiti za kartone, nalaze i termine; samo slanje u CEZIH čeka te dvije stvari.'
         },
         {
           q: 'Imam već softver - zašto bih mijenjao?',
@@ -1265,7 +1273,7 @@ export const hr = {
         },
         {
           q: 'Morate li nešto sami postaviti?',
-          a: 'Ne. Mi daljinski i besplatno postavljamo sustav, migriramo podatke, obučimo osoblje i aktiviramo CEZIH. Jedino što trebate jest vlastita iskaznica za prijavu - softver je ne zamjenjuje.'
+          a: 'Ne. Mi daljinski i besplatno postavljamo sustav, migriramo podatke, obučimo osoblje i aktiviramo CEZIH. Od Vas trebaju samo šifra ustanove, iskaznice, čitač, pristup računalu i nekoliko podataka; točan popis je uz pitanje što trebate pripremiti za početak.'
         }
       ]
     },

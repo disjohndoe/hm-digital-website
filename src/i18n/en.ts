@@ -1235,7 +1235,15 @@ export const en = {
         },
         {
           q: 'What do I need to prepare before getting started?',
-          a: 'Four things: your institution code (from HZZO), the healthcare worker code (7 digits from HZJZ), the physician MBO number (9 digits) and an AKD card with a USB reader. For signing you use the same card or Certilia. We guide you through the entire activation.'
+          a: 'Five things on your side. Start with the first two right away, because the ID card can be collected at the earliest 10 days after the request:',
+          aSteps: [
+    'Institution code. If you already have it, send it to us. If not, it is requested from HZZO with the form "Dodjela šifre neugovorni" (code assignment for non-contracted providers), certified by signature or seal, together with the Ministry of Health decision.',
+    'Authorized health worker ID card. For each doctor who signs findings, activated. If a doctor does not have one, they apply to HZZO themselves and collect it in person at the regional office.',
+    'Reader and computer. A USB smart card reader (any reader marked CCID / ISO 7816, around 15 EUR) and a computer with Windows 10 or 11, one reader for each computer findings are sent from.',
+    'Computer access for the remote setup. TeamViewer (only for the duration of the setup) and administrator rights, because the VPN connection to CEZIH and the ID card software are installed for the whole computer. If someone else maintains your computers, send us their contact.',
+    'Details for user accounts. For each doctor: name, title and specialty, e-mail address and HZJZ number, plus the name, address and OIB of the practice and the activities you will send findings for.'
+          ],
+          aEnd: 'We set up everything else, mostly remotely: card software, VPN, user accounts, linking the ID cards and the first test finding. Until the code and the ID cards arrive, the program can already be used for patient records, findings and appointments; only sending to CEZIH waits for those two.'
         },
         {
           q: 'I already have software - why would I switch?',
@@ -1279,7 +1287,7 @@ export const en = {
         },
         {
           q: 'Do we have to set anything up ourselves?',
-          a: 'No. We set up the system remotely and free of charge: data migration, staff training and CEZIH activation included. The only thing you need is your own health worker ID card for CEZIH login - software cannot replace it.'
+          a: 'No. We set up the system remotely and free of charge: data migration, staff training and CEZIH activation included. On your side there are only the institution code, the ID cards, a card reader, computer access and a few details; the exact list is with the question about what to prepare before getting started.'
         }
       ]
     },
