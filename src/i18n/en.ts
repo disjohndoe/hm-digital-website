@@ -1162,7 +1162,7 @@ export const en = {
         featureList: [
           'Everything in Polyclinic',
           'Dedicated account manager',
-          'Integrations by agreement',
+          'Data migration from your existing system, quoted separately',
           'Priority incident handling'
         ],
         slaNote: 'Availability and support are governed by the Terms of Use.'

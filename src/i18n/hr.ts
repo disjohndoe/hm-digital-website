@@ -1148,7 +1148,7 @@ export const hr = {
         featureList: [
           'Sve iz Poliklinika paketa',
           'Dedicirani account manager',
-          'Integracije po dogovoru',
+          'Prijenos podataka iz starog sustava po ponudi',
           'Prednost pri rješavanju prekida'
         ],
         slaNote: 'Dostupnost i podrška uređeni su Uvjetima korištenja.'
